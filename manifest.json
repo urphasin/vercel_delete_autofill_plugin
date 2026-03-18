@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Vercel Autofill",
+  "version": "1.0",
+  "description": "Autofill Vercel project deletion fields",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://vercel.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
